@@ -9,6 +9,7 @@ pipeline {
                      credentialsId: 'aws-cred']
                 ]) {
                     sh '''
+                        echo "Testing AWS credentials from Jenkins..."
                         aws sts get-caller-identity
                     '''
                 }
