@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudSphere - Cloud Solutions</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f8fc;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0077ff, #00c6ff);
+            color: white;
+            padding: 20px 8%;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: white;
+            color: #0077ff;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .services {
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        .services h2 {
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #0077ff;
+            margin-bottom: 15px;
+        }
+
+        .about {
+            background: white;
+            padding: 80px 8%;
+            text-align: center;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">CloudSphere</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="hero">
+        <h1>Secure & Scalable Cloud Solutions</h1>
+        <p>Power your business with reliable cloud infrastructure, storage, and security.</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</header>
+
+<section class="services" id="services">
+    <h2>Our Cloud Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Cloud Hosting</h3>
+            <p>Fast, secure, and scalable hosting solutions for modern applications.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Storage</h3>
+            <p>Store and access your data anytime with enterprise-grade security.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cyber Security</h3>
+            <p>Protect your infrastructure with advanced cloud security solutions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Why Choose Us?</h2>
+    <br>
+    <p>
+        We provide high-performance cloud infrastructure with 99.99% uptime,
+        global availability, and dedicated support to help your business grow.
+    </p>
+</section>
+
+<footer id="contact">
+    <p>© 2026 CloudSphere. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
