@@ -2,13 +2,16 @@ pipeline {
     agent any
 
     stages {
-        stage('Debug AWS') {
+        stage('Test AWS Credentials') {
             steps {
-                sh '''
-                    aws --version
-                    echo "Testing AWS CLI..."
-                    aws sts get-caller-identity || true
-                '''
+                withCredentials([
+                    [$class: 'AmazonWebServicesCredentialsBinding',
+                     credentialsId: 'aws-cred']
+                ]) {
+                    sh '''
+                        aws sts get-caller-identity
+                    '''
+                }
             }
         }
     }
